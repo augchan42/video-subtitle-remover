@@ -22,7 +22,7 @@ python run_hkai.py --all <directory>
 python run_hkai.py --list <path1> <path2>
 ```
 
-Output files are written as `<filename>_no_sub.mp4` alongside the input.
+Video output is named `<filename>_no_sub.mp4`. The CLI and GUI write it next to the input; `run_hkai.py` moves it to `data/clean/`.
 
 ## Setup
 
